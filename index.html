@@ -1,0 +1,35 @@
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Weather Aggregator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <h2> Weather Aggregator </h2>
+
+  <div class="container">
+    <input type="text" id="city" placeholder="Enter city name">
+    <button onclick="getWeather()">Get Weather</button>
+    <div id="result"></div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>
+      🌦️ Weather Aggregator • Built by Saiansh  
+      <br>
+      <span id="year"></span>
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+
+  <!-- Auto year -->
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
